@@ -1,0 +1,576 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6.ul,
+ol,
+li,
+a {
+    margin: 0;
+    padding: 2px;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 
+---------fonts------
+font-family: "Open Sans", sans-serif;
+ font-family:'Myriad-Pro' ;
+  font-family: "Oswald", sans-serif;
+ */
+@font-face {
+    font-family: 'Myriad-Pro';
+    src: url('fonts/MYRIADPRO-REGULAR.OTF') format('truetype');
+}
+
+/* topbar css */
+.topbar {
+    background-color: #0872b9;
+    height: 32px;
+}
+
+.Welcome-txt {
+    color: #e7e7e7;
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+    padding: 5px;
+}
+
+.social-icon {
+    display: inline-flex;
+
+
+}
+
+.icon {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.social-icon li {
+    margin-left: 25px;
+    padding: 5px;
+}
+
+.social-icon li a {
+    color: #e7e7e7;
+    transition: all ease-in-out 0.2s;
+}
+
+.social-icon li a :hover {
+    color: #353535;
+    transition: all ease-in-out 0.2s;
+}
+
+/* topbar css */
+/* navigation bar css */
+.navbar-brand {
+    padding: 5px 50px !important;
+}
+
+.nav-item .nav-link:hover {
+    color: #4488c3;
+}
+
+.navbar-collapse {
+    padding-right: 42px;
+}
+
+.nav-item .active {
+    color: #4488c3 !important;
+}
+
+/* navigation bar css */
+/* banner part css */
+.banner-main {
+    background-image: url(../img/banner.jpg);
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.banner-overlay {
+    padding: 90px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.banner-content {
+    text-align: right;
+    padding: 42px !important;
+}
+
+.banner-content h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+    font-weight: 400px;
+    color: #fff;
+
+
+}
+
+.banner-content h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    font-weight: 700px;
+    color: #ffffff;
+}
+
+.banner-content p {
+    font-family: "Oswald", sans-serif;
+    font-size: 13px;
+    font-weight: 400px;
+    color: #ffffff;
+    margin: 30px 0;
+
+}
+
+.bautton-group button {
+    font-family: "Oswald", sans-serif;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+.bautton-group button:hover {
+    background-color: #0872b9;
+    border: 2px solid #0872b9;
+    transition: all ease-in-out 0.2s;
+}
+
+/* banner part css */
+/* common-heading css */
+.common-heading {
+    margin: 60px 0 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+
+}
+
+.common-heading p {
+    position: relative;
+}
+
+.common-heading p::before {
+    content: "";
+    height: 1px;
+    width: 47px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+}
+
+.common-heading p::after {
+    content: "";
+    height: 1px;
+    width: 3px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 50.2%;
+}
+
+.common-heading p samp::before {
+    content: "";
+    height: 1px;
+    width: 2px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 50.6%;
+}
+
+.common-heading p samp::after {
+    content: "";
+    height: 1px;
+    width: 1px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 51%;
+}
+
+/* common-heading css */
+/* about part css */
+.about-content p {
+    padding: 25px;
+    text-align: justify;
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* about part css */
+/* services part css */
+.services-main {
+    background-color: #f1f1f1;
+    padding: 50px 20px 20px 20px;
+    position: relative;
+    margin-top: 60px;
+}
+
+.services-main h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.services-main p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+}
+
+.sar-one {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: white;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-main:hover {
+    box-shadow: -1px 0px 20px -3px rgba(0, 0, 0, 0.75);
+    transition: all ease-in-out 0.3s;
+}
+
+.sar-two {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+
+}
+
+.sar-three {
+    height: 69px;
+    width: 69px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+
+.services-main :hover .sar-two {
+    background-color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+
+.services-main :hover .sar-three {
+    background-color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+
+/* services part css */
+/* portfolio part css */
+.portfolio-img {
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: scale(0);
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.link-shape {
+    height: 40px;
+    width: 40px;
+    background-color: #5bc5f4;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portfolio-img:hover .portfolio-overlay {
+    transform: scale(1);
+    transition: all ease-in-out 1s;
+}
+
+/* portfolio part css */
+/* team-part css */
+.team-img {
+    background-color: #f1f1f1;
+    position: relative;
+    overflow: hidden;
+    height: 380px;
+}
+
+.team-content h3 {
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #353535;
+    text-align: center;
+    margin: 5px;
+
+}
+
+.team-content p {
+    font-family: "Oswald", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #353535;
+    text-align: center;
+    margin: 5px;
+}
+
+.team-overlay {
+    position: absolute;
+    height: 100%;
+    width: 35%;
+    background-color: rgba(0, 0, 0, 0.6);
+    top: 0;
+    right: -100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+
+.team-content h3 {
+    transition: all ease-in-out 0.3s;
+}
+
+.team-main:hover .team-content h3 {
+    color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+
+.team-main:hover .team-overlay {
+    right: 0;
+    transition: all ease-in-out 0.3s;
+}
+
+.team-overlay ul li {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.team-overlay ul li:hover {
+    background-color: #5bc5f4;
+    border: 2px solid #5bc5f4;
+}
+
+.team-overlay ul li a {
+    color: #f1f1f1;
+}
+
+/* team-part css */
+/* testimonia part css */
+.test-conten {
+    background-color: #f1f1f1;
+    padding: 20px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.piramid {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    height: 30px;
+    width: 30px;
+    background-color: #f1f1f1;
+    z-index: -1;
+}
+
+.test-conten h3 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #353535;
+
+}
+
+.test-conten ul {
+    display: inline-flex;
+    padding: 0 0 5px 0;
+    margin-bottom: 0;
+}
+
+.test-conten ul li i {
+    font-size: 13px;
+    color: #5bc5f4;
+}
+
+.test-conten h4 {
+    font-family: "Oswald", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #353535;
+    margin: 10px 0;
+}
+
+.test-conten p {
+    font-family: "Oswald", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+}
+
+.test-conten:hover {
+    box-shadow: -1px 0px 20px -3px rgba(0, 0, 0, 0.75);
+    transition: all ease-in-out 0.3s;
+}
+
+/* .test-img:hover {
+    box-shadow: -1px 0px 20px -3px rgba(0, 0, 0, 0.75);
+    transition: all ease-in-out 0.3s;
+} */
+
+/* testimonia part css */
+/* footer part css */
+footer {
+    background-color: #353535;
+    margin-top: 60px;
+    color: #f1f1f1;
+    padding-bottom: 20px;
+}
+
+.footer-first {
+    padding-top: 20px;
+}
+
+.footer-first p {
+    font-size: 10px;
+    margin-top: 30px;
+
+}
+
+.footer-common-heading {
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.footer-second {
+    padding-top: 30px;
+
+
+}
+
+.footer-contact {
+    margin-top: 30px;
+}
+
+.footer-contact p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+}
+
+.footer-second ul li a:hover {
+    color: #5bc5f4;
+}
+
+.footer-third {
+    padding-top: 30px;
+}
+
+.footer-third ul {
+    margin-top: 30px;
+    padding-left: 0;
+}
+
+.footer-third ul li {
+    margin-bottom: 20px;
+}
+
+.footer-third ul li a {
+    color: #f1f1f1;
+    font-size: 13px;
+}
+
+.footer-third ul li a:hover {
+    color: #5bc5f4;
+}
+
+.footer-four {
+    padding-top: 30px;
+}
+
+.plickr-photos {
+    margin-top: 30px;
+
+}
+
+.plickr-photos:hover {
+    transform: scale(1);
+    transition: all ease-in-out 1s;
+}
+
+.footer-last {
+    padding: 10px;
+    text-align: center;
+    background-color: #555555;
+    color: #f1f1f1;
+}
+
+.footer-last p {
+    font-size: 13px;
+}
+
+a {
+    color: #ffffff;
+}
+
+.footer-last a:hover {
+    color: #0872b9;
+
+
+
+}
+
+/* footer part css */
